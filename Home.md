@@ -1,1 +1,6 @@
-Welcome to the jquery.earth-3d wiki!
+Don't hesitate to show off here your projects using jquery.earth-3d. We would be very interested to hear about them.
+
+Just write down the link, the author name, and few words describing it:
+
+* http://www.unlimitedgalaxy.com/, [@sdrdis](http://twitter.com/sdrdis), my pet project, under development.
+
